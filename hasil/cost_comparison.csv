@@ -1,0 +1,4 @@
+model,cost_fn_unit,cost_fp_unit,total_cost_units
+Logistic Regression,5,1,3858
+Decision Tree,5,1,3524
+Random Forest,5,1,3228
